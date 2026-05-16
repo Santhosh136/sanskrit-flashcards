@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import cards from "@/data/letters.json";
 
 type Card = {
@@ -9,6 +9,7 @@ type Card = {
   group: string;
   category: string;
   example: string;
+  audio: string;
 };
 
 export default function Home() {
@@ -48,6 +49,21 @@ export default function Home() {
       );
 
     setIndex(random);
+  };
+
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  const playAudio = (audioPath: string) => {
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+    }
+
+    audioRef.current = new Audio(audioPath);
+
+    audioRef.current.play().catch((err) => {
+      console.error("Audio play failed:", err);
+    });
   };
 
   return (
@@ -99,6 +115,7 @@ export default function Home() {
           <div>
             <div className="text-6xl">
               {current.letter}
+              
             </div>
 
             <div className="
@@ -108,6 +125,21 @@ export default function Home() {
               md:text-2xl
               ">
               {current.english}
+
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  playAudio(current.audio);
+                }}
+                className="
+                  mt-4
+                  p-3
+                  rounded-full
+                  transition
+                "
+              >
+                🔊
+              </button>
             </div>
 
             <div className="mt-2 text-sm text-gray-500">
@@ -132,10 +164,13 @@ export default function Home() {
         <button
           onClick={prevCard}
           className="
-          px-4
-          py-2
+          px-3
+          py-1.5
+          text-sm
           rounded
-          w-[120px]
+          border
+          border-gray-400
+          w-[100px]
           sm:w-auto
           "
         >
@@ -145,10 +180,13 @@ export default function Home() {
         <button
           onClick={shuffleCard}
           className="
-          px-4
-          py-2
+          px-3
+          py-1.5
+          text-sm
           rounded
-          w-[120px]
+          border
+          border-gray-400
+          w-[100px]
           sm:w-auto
           "
         >
@@ -158,10 +196,13 @@ export default function Home() {
         <button
           onClick={nextCard}
           className="
-          px-4
-          py-2
+          px-3
+          py-1.5
+          text-sm
           rounded
-          w-[120px]
+          border
+          border-gray-400
+          w-[100px]
           sm:w-auto
           "
         >

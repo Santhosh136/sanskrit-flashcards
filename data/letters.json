@@ -1,105 +1,120 @@
 [
   {
     "letter":"अ",
-    "english":"A",
+    "english":"a",
+    "audio": "/sounds/a.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"अग्नि"
   },
   {
     "letter":"आ",
-    "english":"Aa",
+    "english":"ā",
+    "audio": "/sounds/aa.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"आकाश"
   },
   {
     "letter":"इ",
-    "english":"E",
+    "english":"i",
+    "audio": "/sounds/i.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"इन्द्र"
   },
   {
     "letter":"ई",
-    "english":"Ee",
+    "english":"ī",
+    "audio": "/sounds/ii.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ईश्वर"
   },
   {
     "letter":"उ",
-    "english":"U",
+    "english":"u",
+    "audio": "/sounds/u.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"उदय"
   },
   {
     "letter":"ऊ",
-    "english":"Uu",
+    "english":"ū",
+    "audio": "/sounds/uu.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ऊष्मा"
   },
   {
     "letter":"ऋ",
-    "english":"Ru",
+    "english":"ṛ",
+    "audio": "/sounds/r.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ऋषि"
   },
   {
     "letter":"ॠ",
-    "english":"Ruu",
+    "english":"ṝ",
+    "audio": "/sounds/rr.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ॠ"
   },
   {
     "letter":"ऌ",
-    "english":"Lu",
+    "english":"ḷ",
+    "audio": "/sounds/l.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ऌ"
   },
   {
     "letter":"ए",
-    "english":"Eaa",
+    "english":"e",
+    "audio": "/sounds/e.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"एक"
   },
   {
     "letter":"ऐ",
-    "english":"Aii",
+    "english":"ai",
+    "audio": "/sounds/ai.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ऐश्वर्यम्"
   },
   {
     "letter":"ओ",
-    "english":"Oo",
+    "english":"o",
+    "audio": "/sounds/o.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"ओषधि"
   },
   {
     "letter":"औ",
-    "english":"Auu",
+    "english":"au",
+    "audio": "/sounds/au.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"औषधम्"
   },
   {
     "letter":"अं",
-    "english":"Am",
+    "english":"aṁ",
+    "audio": "/sounds/am.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"अंश"
   },
   {
     "letter":"अः",
-    "english":"Ah",
+    "english":"aḥ",
+    "audio": "/sounds/aha.mp3",
     "category":"Swaraksharam",
     "group":"Vowels",
     "example":"अतः"
@@ -107,35 +122,40 @@
 
   {
     "letter":"क",
-    "english":"Ka",
+    "english":"ka",
+    "audio": "/sounds/k.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ka-varga",
     "example":"कमलम्"
   },
   {
     "letter":"ख",
-    "english":"K-ha",
+    "english":"kha",
+    "audio": "/sounds/kh.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ka-varga",
     "example":"खगः"
   },
   {
     "letter":"ग",
-    "english":"Ga",
+    "english":"ga",
+    "audio": "/sounds/g.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ka-varga",
     "example":"गजः"
   },
   {
     "letter":"घ",
-    "english":"Gha",
+    "english":"gha",
+    "audio": "/sounds/gh.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ka-varga",
     "example":"घटः"
   },
   {
     "letter":"ङ",
-    "english":"Nga",
+    "english":"ṅa",
+    "audio": "/sounds/ng.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ka-varga",
     "example":"अङ्गम्"
@@ -143,35 +163,40 @@
 
   {
     "letter":"च",
-    "english":"Cha",
+    "english":"ca",
+    "audio": "/sounds/c.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Cha-varga",
     "example":"चन्द्रः"
   },
   {
     "letter":"छ",
-    "english":"Ch-ha",
+    "english":"cha",
+    "audio": "/sounds/ch.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Cha-varga",
     "example":"छाया"
   },
   {
     "letter":"ज",
-    "english":"Ja",
+    "english":"ja",
+    "audio": "/sounds/j.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Cha-varga",
     "example":"जलम्"
   },
   {
     "letter":"झ",
-    "english":"Jh-ha",
+    "english":"jha",
+    "audio": "/sounds/jh.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Cha-varga",
     "example":"झष"
   },
   {
     "letter":"ञ",
-    "english":"Nya",
+    "english":"ña",
+    "audio": "/sounds/nj.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Cha-varga",
     "example":"ज्ञानम्"
@@ -179,35 +204,40 @@
 
   {
     "letter":"ट",
-    "english":"Ta",
+    "english":"ṭa",
+    "audio": "/sounds/t.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ta-varga ",
     "example":"वटः"
   },
   {
     "letter":"ठ",
-    "english":"T-ha",
+    "english":"ṭha",
+    "audio": "/sounds/th.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ta-varga ",
     "example":"पाठः"
   },
   {
     "letter":"ड",
-    "english":"Da",
+    "english":"ḍa",
+    "audio": "/sounds/d.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ta-varga ",
     "example":"डमरुः"
   },
   {
     "letter":"ढ",
-    "english":"D-ha",
+    "english":"ḍha",
+    "audio": "/sounds/dh.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Ta-varga ",
     "example":"ढक्कः"
   },
   {
     "letter":"ण",
-    "english":"Na",
+    "english":"ṇa",
+    "audio": "/sounds/n.mp3", 
     "category":"Vargeeya Vyanjanani",
     "group":"Ta-varga ",
     "example":"गणः"
@@ -215,35 +245,40 @@
 
   {
     "letter":"त",
-    "english":"Tha",
+    "english":"ta",
+    "audio": "/sounds/lt.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Tha-varga",
     "example":"तरुः"
   },
   {
     "letter":"थ",
-    "english":"Th-ha",
+    "english":"tha",
+    "audio": "/sounds/lth.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Tha-varga",
     "example":"पथः"
   },
   {
     "letter":"द",
-    "english":"Dha",
+    "english":"da",
+    "audio": "/sounds/ld.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Tha-varga",
     "example":"देवः"
   },
   {
     "letter":"ध",
-    "english":"Dh-ha",
+    "english":"dha",
+    "audio": "/sounds/ldh.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Tha-varga",
     "example":"धर्मः"
   },
   {
     "letter":"न",
-    "english":"Na",
+    "english":"na",
+    "audio": "/sounds/an.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Tha-varga",
     "example":"नदी"
@@ -251,35 +286,40 @@
 
   {
     "letter":"प",
-    "english":"Pa",
+    "english":"pa",
+    "audio": "/sounds/p.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Pa-varga",
     "example":"पद्मम्"
   },
   {
     "letter":"फ",
-    "english":"Pha",
+    "english":"pha",
+    "audio": "/sounds/ph.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Pa-varga",
     "example":"फलम्"
   },
   {
     "letter":"ब",
-    "english":"Ba",
+    "english":"ba",
+    "audio": "/sounds/b.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Pa-varga",
     "example":"बलम्"
   },
   {
     "letter":"भ",
-    "english":"Bha",
+    "english":"bha",
+    "audio": "/sounds/bh.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Pa-varga",
     "example":"भानुः"
   },
   {
     "letter":"म",
-    "english":"Ma",
+    "english":"ma",
+    "audio": "/sounds/m.mp3",
     "category":"Vargeeya Vyanjanani",
     "group":"Pa-varga",
     "example":"माता"
@@ -287,56 +327,64 @@
 
   {
     "letter":"य",
-    "english":"Ya",
+    "english":"ya",
+    "audio": "/sounds/y.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Antastha",
     "example":"योगः"
   },
   {
     "letter":"र",
-    "english":"Ra",
+    "english":"ra",
+    "audio": "/sounds/rrr.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Antastha",
     "example":"रामः"
   },
   {
     "letter":"ल",
-    "english":"La",
+    "english":"la",
+    "audio": "/sounds/sl.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Antastha",
     "example":"लोकः"
   },
   {
     "letter":"व",
-    "english":"Va",
+    "english":"va",
+    "audio": "/sounds/v.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Antastha",
     "example":"वनम्"
   },
   {
     "letter":"श",
-    "english":"Sha",
+    "english":"śa",
+    "audio": "/sounds/z.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Ushmana",
     "example":"शिवः"
   },
   {
     "letter":"ष",
-    "english":"Ssha",
+    "english":"ṣa",
+    "audio": "/sounds/sh.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Ushmana",
     "example":"षट्"
   },
   {
     "letter":"स",
-    "english":"Sa",
+    "english":"sa",
+    "audio": "/sounds/s.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Ushmana",
     "example":"सूर्यः"
   },
   {
     "letter":"ह",
-    "english":"Ha",
+    "english":"ha",
+    "audio": "/sounds/h.mp3",
     "category":"Avargeeya Vyanjanani",
     "group":"Ushmana",
     "example":"हरिः"
