@@ -1,0 +1,344 @@
+[
+  {
+    "letter":"अ",
+    "english":"A",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"अग्नि"
+  },
+  {
+    "letter":"आ",
+    "english":"Aa",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"आकाश"
+  },
+  {
+    "letter":"इ",
+    "english":"E",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"इन्द्र"
+  },
+  {
+    "letter":"ई",
+    "english":"Ee",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ईश्वर"
+  },
+  {
+    "letter":"उ",
+    "english":"U",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"उदय"
+  },
+  {
+    "letter":"ऊ",
+    "english":"Uu",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ऊष्मा"
+  },
+  {
+    "letter":"ऋ",
+    "english":"Ru",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ऋषि"
+  },
+  {
+    "letter":"ॠ",
+    "english":"Ruu",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ॠ"
+  },
+  {
+    "letter":"ऌ",
+    "english":"Lu",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ऌ"
+  },
+  {
+    "letter":"ए",
+    "english":"Eaa",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"एक"
+  },
+  {
+    "letter":"ऐ",
+    "english":"Aii",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ऐश्वर्यम्"
+  },
+  {
+    "letter":"ओ",
+    "english":"Oo",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"ओषधि"
+  },
+  {
+    "letter":"औ",
+    "english":"Auu",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"औषधम्"
+  },
+  {
+    "letter":"अं",
+    "english":"Am",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"अंश"
+  },
+  {
+    "letter":"अः",
+    "english":"Ah",
+    "category":"Swaraksharam",
+    "group":"Vowels",
+    "example":"अतः"
+  },
+
+  {
+    "letter":"क",
+    "english":"Ka",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ka-varga",
+    "example":"कमलम्"
+  },
+  {
+    "letter":"ख",
+    "english":"K-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ka-varga",
+    "example":"खगः"
+  },
+  {
+    "letter":"ग",
+    "english":"Ga",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ka-varga",
+    "example":"गजः"
+  },
+  {
+    "letter":"घ",
+    "english":"Gha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ka-varga",
+    "example":"घटः"
+  },
+  {
+    "letter":"ङ",
+    "english":"Nga",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ka-varga",
+    "example":"अङ्गम्"
+  },
+
+  {
+    "letter":"च",
+    "english":"Cha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Cha-varga",
+    "example":"चन्द्रः"
+  },
+  {
+    "letter":"छ",
+    "english":"Ch-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Cha-varga",
+    "example":"छाया"
+  },
+  {
+    "letter":"ज",
+    "english":"Ja",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Cha-varga",
+    "example":"जलम्"
+  },
+  {
+    "letter":"झ",
+    "english":"Jh-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Cha-varga",
+    "example":"झष"
+  },
+  {
+    "letter":"ञ",
+    "english":"Nya",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Cha-varga",
+    "example":"ज्ञानम्"
+  },
+
+  {
+    "letter":"ट",
+    "english":"Ta",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ta-varga ",
+    "example":"वटः"
+  },
+  {
+    "letter":"ठ",
+    "english":"T-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ta-varga ",
+    "example":"पाठः"
+  },
+  {
+    "letter":"ड",
+    "english":"Da",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ta-varga ",
+    "example":"डमरुः"
+  },
+  {
+    "letter":"ढ",
+    "english":"D-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ta-varga ",
+    "example":"ढक्कः"
+  },
+  {
+    "letter":"ण",
+    "english":"Na",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Ta-varga ",
+    "example":"गणः"
+  },
+
+  {
+    "letter":"त",
+    "english":"Tha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Tha-varga",
+    "example":"तरुः"
+  },
+  {
+    "letter":"थ",
+    "english":"Th-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Tha-varga",
+    "example":"पथः"
+  },
+  {
+    "letter":"द",
+    "english":"Dha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Tha-varga",
+    "example":"देवः"
+  },
+  {
+    "letter":"ध",
+    "english":"Dh-ha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Tha-varga",
+    "example":"धर्मः"
+  },
+  {
+    "letter":"न",
+    "english":"Na",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Tha-varga",
+    "example":"नदी"
+  },
+
+  {
+    "letter":"प",
+    "english":"Pa",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Pa-varga",
+    "example":"पद्मम्"
+  },
+  {
+    "letter":"फ",
+    "english":"Pha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Pa-varga",
+    "example":"फलम्"
+  },
+  {
+    "letter":"ब",
+    "english":"Ba",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Pa-varga",
+    "example":"बलम्"
+  },
+  {
+    "letter":"भ",
+    "english":"Bha",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Pa-varga",
+    "example":"भानुः"
+  },
+  {
+    "letter":"म",
+    "english":"Ma",
+    "category":"Vargeeya Vyanjanani",
+    "group":"Pa-varga",
+    "example":"माता"
+  },
+
+  {
+    "letter":"य",
+    "english":"Ya",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Antastha",
+    "example":"योगः"
+  },
+  {
+    "letter":"र",
+    "english":"Ra",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Antastha",
+    "example":"रामः"
+  },
+  {
+    "letter":"ल",
+    "english":"La",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Antastha",
+    "example":"लोकः"
+  },
+  {
+    "letter":"व",
+    "english":"Va",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Antastha",
+    "example":"वनम्"
+  },
+  {
+    "letter":"श",
+    "english":"Sha",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Ushmana",
+    "example":"शिवः"
+  },
+  {
+    "letter":"ष",
+    "english":"Ssha",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Ushmana",
+    "example":"षट्"
+  },
+  {
+    "letter":"स",
+    "english":"Sa",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Ushmana",
+    "example":"सूर्यः"
+  },
+  {
+    "letter":"ह",
+    "english":"Ha",
+    "category":"Avargeeya Vyanjanani",
+    "group":"Ushmana",
+    "example":"हरिः"
+  }
+]
